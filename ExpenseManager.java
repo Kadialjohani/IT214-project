@@ -11,7 +11,7 @@ public class ExpenseManager implements Reportable {
     }
 
     public void addExpense(String category, double amount) {
-        expenses.add(new Expense(category, amount));
+        expenses.add(new Expense(amount, category));
     }
 
     public double getCategoryTotal(String category) {
